@@ -71,7 +71,7 @@ const es: Translations = {
     aiChatQuestion: "¿Es buena una amortización de 8,1 años?",
     aiChatAnswer: "8,1 años es una cifra ilustrativa, no un presupuesto ni una previsión. La amortización depende del coste de instalación, el consumo, las tarifas de compra y venta de electricidad y las ayudas a las que tengas derecho. Una batería cambia tanto el coste inicial como el ahorro.",
     aiChatFollowup: "¿Y cuál sería mi factura de la red el primer año?",
-    aiTariffNote: "Tarifa ilustrativa: €0,43/kWh, redondeada desde el valor predeterminado de Irlanda de €0,433/kWh de la app (datos etiquetados mayo de 2026). No es una oferta actual de un proveedor. Usa tu factura y comprueba",
+    aiTariffNote: "Tarifa ilustrativa: €0,38/kWh, valor predeterminado de Irlanda de la app (datos etiquetados diciembre de 2026). No es una oferta actual de un proveedor. Usa tu factura y comprueba",
     aiGrantLink: "los requisitos de las ayudas SEAI",
     aiReviewNote: "Ejemplo revisado el 15 de noviembre de 2026; los 8,1 años no son un resultado calculado.",
     aiChatTyping: "Solo una ilustración. No se está realizando ningún cálculo.",
