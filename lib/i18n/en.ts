@@ -71,7 +71,7 @@ const en: Translations = {
     aiChatQuestion: "Is an 8.1 year payback good?",
     aiChatAnswer: "8.1 years is an illustrative figure, not a quote or a forecast. Payback depends on installation cost, usage, import and export rates, and any grant you qualify for. A battery changes both upfront cost and savings.",
     aiChatFollowup: "Yes, and what's my year-1 grid bill?",
-    aiTariffNote: "Tariff illustration: €0.43/kWh, rounded from the app's €0.433/kWh Ireland default (dataset labelled May 2026). Not a current supplier quote. Use your own bill and check",
+    aiTariffNote: "Tariff illustration: €0.38/kWh Ireland default (dataset labelled December 2026). Not a current supplier quote. Use your own bill and check",
     aiGrantLink: "SEAI grant eligibility",
     aiReviewNote: "Example reviewed 15 November 2026; the 8.1-year figure is not a calculated result.",
     aiChatTyping: "Illustration only. No calculation is running.",
