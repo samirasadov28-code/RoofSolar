@@ -71,7 +71,7 @@ const pt: Translations = {
     aiChatQuestion: "Um retorno em 8,1 anos é bom?",
     aiChatAnswer: "8,1 anos é um valor ilustrativo, não um orçamento nem uma previsão. O retorno depende do custo de instalação, do consumo, das tarifas de compra e venda de eletricidade e dos apoios a que tenha direito. Uma bateria altera tanto o custo inicial como as poupanças.",
     aiChatFollowup: "E qual seria a minha fatura da rede no primeiro ano?",
-    aiTariffNote: "Tarifa ilustrativa: €0,43/kWh, arredondada do valor predefinido da aplicação para a Irlanda de €0,433/kWh (dados identificados como maio de 2026). Não é uma oferta atual de um fornecedor. Use a sua fatura e verifique",
+    aiTariffNote: "Tarifa ilustrativa: €0,38/kWh, valor predefinido da aplicação para a Irlanda (dados identificados como dezembro de 2026). Não é uma oferta atual de um fornecedor. Use a sua fatura e verifique",
     aiGrantLink: "a elegibilidade para os apoios SEAI",
     aiReviewNote: "Exemplo revisto em 15 de novembro de 2026; os 8,1 anos não são um resultado calculado.",
     aiChatTyping: "Apenas uma ilustração. Não está a ser feito nenhum cálculo.",
