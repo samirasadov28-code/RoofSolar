@@ -71,7 +71,7 @@ const fr: Translations = {
     aiChatQuestion: "Un retour sur investissement en 8,1 ans est-il satisfaisant ?",
     aiChatAnswer: "8,1 ans est une illustration, pas un devis ni une prévision. Le délai dépend du coût d’installation, de la consommation, des tarifs d’achat et de revente d’électricité et des aides auxquelles vous avez droit. Une batterie modifie le coût initial et les économies.",
     aiChatFollowup: "Et quelle serait ma facture réseau la première année ?",
-    aiTariffNote: "Tarif illustratif : €0,43/kWh, arrondi à partir de la valeur par défaut irlandaise de €0,433/kWh de l’application (données étiquetées mai 2026). Ce n’est pas un tarif fournisseur actuel. Utilisez votre facture et vérifiez",
+    aiTariffNote: "Tarif illustratif : €0,38/kWh, valeur par défaut irlandaise de l’application (données étiquetées décembre 2026). Ce n’est pas un tarif fournisseur actuel. Utilisez votre facture et vérifiez",
     aiGrantLink: "l’éligibilité aux aides SEAI",
     aiReviewNote: "Exemple relu le 15 novembre 2026 ; le délai de 8,1 ans n’est pas un résultat calculé.",
     aiChatTyping: "Illustration uniquement. Aucun calcul en cours.",
