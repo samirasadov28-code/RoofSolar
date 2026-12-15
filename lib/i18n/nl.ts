@@ -71,7 +71,7 @@ const nl: Translations = {
     aiChatQuestion: "Is een terugverdientijd van 8,1 jaar goed?",
     aiChatAnswer: "8,1 jaar is een illustratief getal, geen offerte of voorspelling. De terugverdientijd hangt af van installatiekosten, verbruik, inkoop- en teruglevertarieven en subsidies waarvoor u in aanmerking komt. Een batterij verandert zowel de aanschafkosten als de besparingen.",
     aiChatFollowup: "En wat zou mijn netstroomrekening in het eerste jaar zijn?",
-    aiTariffNote: "Tariefvoorbeeld: €0,43/kWh, afgerond van de Ierse standaardwaarde van €0,433/kWh in de app (dataset gelabeld mei 2026). Geen actueel leveranciersaanbod. Gebruik uw eigen rekening en controleer",
+    aiTariffNote: "Tariefvoorbeeld: €0,38/kWh, Ierse standaardwaarde in de app (dataset gelabeld december 2026). Geen actueel leveranciersaanbod. Gebruik uw eigen rekening en controleer",
     aiGrantLink: "of u voor SEAI-subsidie in aanmerking komt",
     aiReviewNote: "Voorbeeld nagekeken op 15 november 2026; de 8,1 jaar is geen berekend resultaat.",
     aiChatTyping: "Alleen een illustratie. Er wordt geen berekening uitgevoerd.",
