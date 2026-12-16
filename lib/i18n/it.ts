@@ -71,7 +71,7 @@ const it: Translations = {
     aiChatQuestion: "Un rientro in 8,1 anni è buono?",
     aiChatAnswer: "8,1 anni è un dato illustrativo, non un preventivo né una previsione. Il rientro dipende dal costo di installazione, dai consumi, dalle tariffe di acquisto e vendita dell’elettricità e dagli incentivi spettanti. Una batteria modifica sia il costo iniziale sia i risparmi.",
     aiChatFollowup: "E quale sarebbe la mia bolletta di rete nel primo anno?",
-    aiTariffNote: "Tariffa illustrativa: €0,43/kWh, arrotondata dal valore predefinito irlandese dell’app di €0,433/kWh (dati etichettati maggio 2026). Non è un’offerta attuale di un fornitore. Usa la tua bolletta e verifica",
+    aiTariffNote: "Tariffa illustrativa: €0,38/kWh, valore predefinito irlandese dell’app (dati etichettati dicembre 2026). Non è un’offerta attuale di un fornitore. Usa la tua bolletta e verifica",
     aiGrantLink: "i requisiti per gli incentivi SEAI",
     aiReviewNote: "Esempio rivisto il 15 novembre 2026; gli 8,1 anni non sono un risultato calcolato.",
     aiChatTyping: "Solo un’illustrazione. Nessun calcolo in corso.",

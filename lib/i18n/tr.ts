@@ -71,7 +71,7 @@ const tr: Translations = {
     aiChatQuestion: "8,1 yıllık geri ödeme süresi iyi mi?",
     aiChatAnswer: "8,1 yıl temsili bir değerdir; fiyat teklifi veya öngörü değildir. Geri ödeme süresi kurulum maliyetine, tüketime, elektrik alış ve satış tarifelerine ve hak kazandığınız teşviklere bağlıdır. Batarya hem ilk maliyeti hem tasarrufu değiştirir.",
     aiChatFollowup: "Peki ilk yıl şebeke elektrik faturam ne olurdu?",
-    aiTariffNote: "Tarife örneği: €0,43/kWh; uygulamanın İrlanda için €0,433/kWh varsayılan değerinden yuvarlanmıştır (veri seti Mayıs 2026 olarak etiketli). Güncel tedarikçi teklifi değildir. Kendi faturanızı kullanın ve kontrol edin:",
+    aiTariffNote: "Tarife örneği: €0,38/kWh; uygulamanın İrlanda için varsayılan değeri (veri seti Aralık 2026 olarak etiketli). Güncel tedarikçi teklifi değildir. Kendi faturanızı kullanın ve kontrol edin:",
     aiGrantLink: "SEAI teşvik uygunluğu",
     aiReviewNote: "Örnek 15 Kasım 2026 tarihinde gözden geçirildi; 8,1 yıl hesaplanmış bir sonuç değildir.",
     aiChatTyping: "Yalnızca örnektir. Hesaplama yapılmıyor.",

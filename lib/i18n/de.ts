@@ -71,7 +71,7 @@ const de: Translations = {
     aiChatQuestion: "Sind 8,1 Jahre Amortisationszeit gut?",
     aiChatAnswer: "8,1 Jahre sind ein Beispiel, kein Angebot und keine Prognose. Die Amortisation hängt von Installationskosten, Verbrauch, Bezugs- und Einspeisetarifen sowie deiner Förderberechtigung ab. Eine Batterie verändert Anfangskosten und Einsparungen.",
     aiChatFollowup: "Und wie hoch wäre meine Netzstromrechnung im ersten Jahr?",
-    aiTariffNote: "Tarifbeispiel: €0,43/kWh, gerundet aus dem irischen App-Standardwert von €0,433/kWh (Datensatz mit Standangabe Mai 2026). Kein aktuelles Lieferantenangebot. Nutze deine eigene Rechnung und prüfe",
+    aiTariffNote: "Tarifbeispiel: €0,38/kWh, irischer App-Standardwert (Datensatz mit Standangabe Dezember 2026). Kein aktuelles Lieferantenangebot. Nutze deine eigene Rechnung und prüfe",
     aiGrantLink: "die SEAI-Förderberechtigung",
     aiReviewNote: "Beispiel geprüft am 15. November 2026; die 8,1 Jahre sind kein berechnetes Ergebnis.",
     aiChatTyping: "Nur eine Veranschaulichung. Es läuft keine Berechnung.",

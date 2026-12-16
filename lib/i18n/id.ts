@@ -71,7 +71,7 @@ const id: Translations = {
     aiChatQuestion: "Apakah balik modal 8,1 tahun itu baik?",
     aiChatAnswer: "8,1 tahun adalah angka ilustratif, bukan penawaran harga atau prakiraan. Balik modal bergantung pada biaya pemasangan, pemakaian, tarif beli dan jual listrik, serta subsidi yang memenuhi syarat Anda. Baterai mengubah biaya awal dan penghematan.",
     aiChatFollowup: "Lalu berapa tagihan listrik jaringan saya pada tahun pertama?",
-    aiTariffNote: "Ilustrasi tarif: €0,43/kWh, dibulatkan dari nilai bawaan aplikasi untuk Irlandia sebesar €0,433/kWh (dataset berlabel Mei 2026). Bukan penawaran pemasok saat ini. Gunakan tagihan Anda sendiri dan periksa",
+    aiTariffNote: "Ilustrasi tarif: €0,38/kWh, nilai bawaan aplikasi untuk Irlandia (dataset berlabel Desember 2026). Bukan penawaran pemasok saat ini. Gunakan tagihan Anda sendiri dan periksa",
     aiGrantLink: "kelayakan subsidi SEAI",
     aiReviewNote: "Contoh ditinjau 15 November 2026; angka 8,1 tahun bukan hasil perhitungan.",
     aiChatTyping: "Hanya ilustrasi. Tidak ada perhitungan yang berjalan.",
