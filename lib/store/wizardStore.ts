@@ -104,7 +104,7 @@ const defaultInputs: WizardInputs = {
   tariffType: 'fixed',
   importPricePerKwh: 0.38,
   exportPricePerKwh: 0.19,
-  grant: 3000,
+  grant: 1800,
   systemCostGross: 0,  // 0 = use auto-estimate (panelCount × 900 + battery)
   dayPricePerKwh: 0.38,
   nightPricePerKwh: 0.20,
