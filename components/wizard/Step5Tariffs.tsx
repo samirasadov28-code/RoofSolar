@@ -1,6 +1,6 @@
 'use client';
 
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { useWizardStore } from '@/lib/store/wizardStore';
 import { getGrant } from '@/lib/engine/grants';
 import { getCountryDefaults, TARIFF_DATA_AS_OF } from '@/lib/countryDefaults';
@@ -21,6 +21,16 @@ export function Step5Tariffs({ onNext, onBack }: { onNext: () => void; onBack: (
       ? inputs.systemCostGross
       : inputs.panelCount * 900 + (inputs.hasBattery ? inputs.batteryKwh * 600 : 0);
   const grantAmount = getGrant(cc, inputs.systemKwp, autoGross);
+
+  // Keep the grant field on the auto-detected amount for the actual system
+  // size (e.g. EUR 1,400 at 2 kWp in Ireland, not the EUR 1,800 country
+  // maximum) until the user edits it manually. Step 6/7 net capex and the
+  // calculate API both then use the same grant figure.
+  useEffect(() => {
+    if (!inputs.grantManuallyEdited && inputs.grant !== grantAmount) {
+      setInputs({ grant: grantAmount });
+    }
+  }, [grantAmount, inputs.grant, inputs.grantManuallyEdited, setInputs]);
 
   return (
     <div className="space-y-6">
@@ -92,7 +102,7 @@ export function Step5Tariffs({ onNext, onBack }: { onNext: () => void; onBack: (
           {symbol && <span className="absolute left-3 top-2.5 text-gray-500 text-sm">{symbol}</span>}
           <NumericInput
             value={inputs.grant}
-            onChange={(n) => setInputs({ grant: n })}
+            onChange={(n) => setInputs({ grant: n, grantManuallyEdited: true })}
             className={`w-full border border-gray-300 rounded-lg ${symbol ? 'pl-6' : 'pl-3'} pr-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-yellow-400`}
           />
         </div>

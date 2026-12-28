@@ -47,6 +47,8 @@ export interface WizardInputs {
   importPricePerKwh: number;
   exportPricePerKwh: number;
   grant: number;
+  /** True once the user edits the grant field in Step 5; until then it follows the auto-detected amount. */
+  grantManuallyEdited: boolean;
   systemCostGross: number;   // user-editable gross system cost
   dayPricePerKwh: number;
   nightPricePerKwh: number;
@@ -105,6 +107,7 @@ const defaultInputs: WizardInputs = {
   importPricePerKwh: 0.38,
   exportPricePerKwh: 0.19,
   grant: 1800,
+  grantManuallyEdited: false,
   systemCostGross: 0,  // 0 = use auto-estimate (panelCount × 900 + battery)
   dayPricePerKwh: 0.38,
   nightPricePerKwh: 0.20,

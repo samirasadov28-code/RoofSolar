@@ -145,6 +145,7 @@ export function Step1Address({ onNext }: { onNext: () => void }) {
       countryCode: s.countryCode,
       displayName: s.displayName,
       grant: defaults.grant,
+      grantManuallyEdited: false,
       annualKwh: defaults.annualKwh,
       importPricePerKwh: defaults.importPricePerKwh,
       exportPricePerKwh: defaults.exportPricePerKwh,
@@ -239,6 +240,7 @@ export function Step1Address({ onNext }: { onNext: () => void }) {
               setInputs({
                 countryCode: cc,
                 grant: defaults.grant,
+                grantManuallyEdited: false,
                 annualKwh: defaults.annualKwh,
                 importPricePerKwh: defaults.importPricePerKwh,
                 exportPricePerKwh: defaults.exportPricePerKwh,
